@@ -1463,6 +1463,66 @@
      "captionEn": "Limit resharing with short-lived, identity-bound playback credentials and revocable access, not with a promise that spreading the content is impossible"
     }
    ]
+  },
+  "embed-live-watch-sdk": {
+   "cover": {
+    "w": 1024,
+    "h": 576,
+    "alt": "空无一人的企业会议室，深色长桌两侧摆着米色转椅，尽头墙上挂着关闭的显示屏，右侧落地窗外是阴天的城市和山影",
+    "credit": {
+     "creator": "rawpixel 公共领域图库",
+     "source": "rawpixel",
+     "source_name": "rawpixel 公共领域图库",
+     "license": "CC0",
+     "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "title": "Empty elegant boardroom with a long table",
+     "landing": "https://www.rawpixel.com/image/3283959/free-photo-image-lobby-conference-room-dining-tabletop"
+    },
+    "src": "/images/embed-live-watch-sdk/cover.webp",
+    "src800": "/images/embed-live-watch-sdk/cover-800.webp",
+    "src720": "/images/embed-live-watch-sdk/cover-720.webp",
+    "src400": "/images/embed-live-watch-sdk/cover-400.webp",
+    "altEn": "An empty corporate boardroom with a long dark table, beige swivel chairs on both sides, a blank display on the far wall, and floor-to-ceiling windows opening onto an overcast city and distant hills"
+   },
+   "og": "/images/embed-live-watch-sdk/og.jpg",
+   "inline": [
+    {
+     "src": "/images/embed-live-watch-sdk/inline-1.webp",
+     "w": 1024,
+     "h": 683,
+     "alt": "靠窗的白色会议室里摆着两张长桌和一排黑色木脚椅，桌上有一只小盆栽，窗外是对面的浅色楼房",
+     "caption": "先决定要留下什么：托管观看页、只嵌播放器，还是用 SDK 在自有页面里复现完整体验",
+     "credit": {
+      "creator": "rawpixel 公共领域图库",
+      "source": "rawpixel",
+      "source_name": "rawpixel 公共领域图库",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "title": "Empty office meeting room",
+      "landing": "https://www.rawpixel.com/image/5927697/photo-image-public-domain-business-room"
+     },
+     "altEn": "A white meeting room by the windows with two long tables and a row of black chairs on wooden legs, a small potted plant on one table, and pale buildings across the street",
+     "captionEn": "Decide what must stay yours first: a hosted watch page, a player-only embed, or an SDK that recreates the full experience on your own pages"
+    },
+    {
+     "src": "/images/embed-live-watch-sdk/inline-2.webp",
+     "w": 1024,
+     "h": 683,
+     "alt": "交换机面板上插着一排橙色网线，黄色端口标签写着 AP-018、AP-019，周围还有蓝色和绿色线缆",
+     "caption": "画面和互动往往是两条链路：只把播放器嵌进页面，并不会自动带上聊天、签到或连麦",
+     "credit": {
+      "creator": "rawpixel 公共领域图库",
+      "source": "rawpixel",
+      "source_name": "rawpixel 公共领域图库",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "title": "Networking cables in a patch panel",
+      "landing": "https://www.rawpixel.com/image/5919227/image-background-public-domain-technology"
+     },
+     "altEn": "A row of orange Ethernet cables plugged into a switch panel, with yellow port labels reading AP-018 and AP-019, surrounded by blue and green cables",
+     "captionEn": "Picture and interaction are often two pipelines: embedding a player does not automatically add chat, check-in, or guest linking"
+    }
+   ]
   }
  },
  "site": {
