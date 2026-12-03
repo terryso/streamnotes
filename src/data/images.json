@@ -1523,6 +1523,66 @@
      "captionEn": "Picture and interaction are often two pipelines: embedding a player does not automatically add chat, check-in, or guest linking"
     }
    ]
+  },
+  "live-audio-quality": {
+   "cover": {
+    "w": 1600,
+    "h": 900,
+    "alt": "调音台特写，一排白色推子和带编号的通道标签，背后是虚化的蓝色旋钮和红色指示灯",
+    "credit": {
+     "creator": "Nilo Velez",
+     "title": "Big audio mixer with multiple knobs and buttons.",
+     "source": "wordpress",
+     "source_name": "WordPress Photo Directory",
+     "license": "CC0",
+     "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "landing": "https://wordpress.org/photos/photo/90165c53e4/"
+    },
+    "src": "/images/live-audio-quality/cover.webp",
+    "src800": "/images/live-audio-quality/cover-800.webp",
+    "src720": "/images/live-audio-quality/cover-720.webp",
+    "src400": "/images/live-audio-quality/cover-400.webp",
+    "altEn": "Close-up of an audio mixer: a row of white faders with numbered channel labels, blurred blue knobs and red indicator lights behind"
+   },
+   "og": "/images/live-audio-quality/og.jpg",
+   "inline": [
+    {
+     "src": "/images/live-audio-quality/inline-1.webp",
+     "w": 1024,
+     "h": 683,
+     "alt": "立在支架上的一支话筒，背景是暖色调的虚化灯光",
+     "caption": "拾音质量首先取决于话筒离嘴的距离：先把话筒放近，再考虑换更贵的设备",
+     "credit": {
+      "creator": "freestocks.org",
+      "title": "Microphone",
+      "source": "flickr",
+      "source_name": "Flickr",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "landing": "https://www.flickr.com/photos/135396164@N05/25862728632"
+     },
+     "altEn": "A single microphone on a stand against warm, blurred background lights",
+     "captionEn": "Pickup quality depends first on mouth-to-mic distance: move the microphone closer before reaching for more expensive gear"
+    },
+    {
+     "src": "/images/live-audio-quality/inline-2.webp",
+     "w": 1024,
+     "h": 685,
+     "alt": "昏暗的室内，一支话筒斜架在支架上，线缆垂向地面",
+     "caption": "开播前逐支话筒试音，并用测试信号核对音画同步，比开播后临时补救可靠得多",
+     "credit": {
+      "creator": "Photo Cindy",
+      "title": "Microphone",
+      "source": "flickr",
+      "source_name": "Flickr",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "landing": "https://www.flickr.com/photos/13631562@N00/4946114680"
+     },
+     "altEn": "In a dim room, a microphone angled on a stand with its cable hanging toward the floor",
+     "captionEn": "Testing every microphone and checking lip sync with a test signal before going live is far more reliable than fixing things on air"
+    }
+   ]
   }
  },
  "site": {
