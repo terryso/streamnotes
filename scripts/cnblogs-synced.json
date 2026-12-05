@@ -104,6 +104,13 @@
       "title": "企业直播声音怎么做好：话筒、回声、响度与音画同步",
       "url": "https://www.cnblogs.com/NickYao/p/23857176",
       "syncedAt": "2026-12-03T09:11:09+08:00"
+    },
+    {
+      "slug": "live-backup-failover",
+      "postid": "23879397",
+      "title": "企业直播容灾怎么做：备路推流、主备切换与断流恢复的实践建议",
+      "url": "https://www.cnblogs.com/NickYao/p/23879397",
+      "syncedAt": "2026-12-05T09:10:14+08:00"
     }
   ]
 }
