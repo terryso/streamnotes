@@ -1583,6 +1583,66 @@
      "captionEn": "Testing every microphone and checking lip sync with a test signal before going live is far more reliable than fixing things on air"
     }
    ]
+  },
+  "live-backup-failover": {
+   "cover": {
+    "w": 1024,
+    "h": 576,
+    "alt": "机房内一排服务器机柜亮着彩色指示灯，灯光倒映在地面上",
+    "credit": {
+     "creator": "rawpixel 公共领域图库",
+     "source": "rawpixel",
+     "source_name": "rawpixel 公共领域图库",
+     "license": "CC0",
+     "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "landing": "https://www.rawpixel.com/image/5913365/image-lights-public-domain-technology",
+     "title": "Free power zone image"
+    },
+    "src": "/images/live-backup-failover/cover.webp",
+    "src800": "/images/live-backup-failover/cover-800.webp",
+    "src720": "/images/live-backup-failover/cover-720.webp",
+    "src400": "/images/live-backup-failover/cover-400.webp",
+    "altEn": "Server racks in a data center glow with colored status lights, reflected on the floor"
+   },
+   "og": "/images/live-backup-failover/og.jpg",
+   "inline": [
+    {
+     "src": "/images/live-backup-failover/inline-1.webp",
+     "w": 1024,
+     "h": 769,
+     "alt": "机柜中成束的蓝白网线连接到一排服务器，两条理线带把线缆分成相对独立的路径",
+     "caption": "备路要真正独立：第二套设备和第二条网络，不要和主路共用同一个出口",
+     "credit": {
+      "creator": "rawpixel 公共领域图库",
+      "source": "rawpixel",
+      "source_name": "rawpixel 公共领域图库",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "landing": "https://www.rawpixel.com/image/5914966/image-public-domain-technology-free",
+      "title": "Free Modern Hi Tech Data"
+     },
+     "altEn": "Bundles of blue and white network cables connecting a row of servers, with cable ties separating the runs",
+     "captionEn": "A backup path must be independent: a second encoder and a second network, not a shared egress with the primary"
+    },
+    {
+     "src": "/images/live-backup-failover/inline-2.webp",
+     "w": 1024,
+     "h": 727,
+     "alt": "黑色背景上呈扇形散开的光纤，端部亮着红光",
+     "caption": "传输协议能提高公网上的抗丢包能力，但不能代替一条独立的备路",
+     "credit": {
+      "creator": "rawpixel 公共领域图库",
+      "source": "rawpixel",
+      "source_name": "rawpixel 公共领域图库",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "landing": "https://www.rawpixel.com/image/5966166/fiber-optics-close-up",
+      "title": "Fiber Optics Close-Up"
+     },
+     "altEn": "A fan of optical fibers against a black background, with glowing red tips",
+     "captionEn": "A resilient transport protocol can improve loss recovery on the public internet, but it does not replace an independent backup path"
+    }
+   ]
   }
  },
  "site": {
