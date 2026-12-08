@@ -1643,6 +1643,66 @@
      "captionEn": "A resilient transport protocol can improve loss recovery on the public internet, but it does not replace an independent backup path"
     }
    ]
+  },
+  "hybrid-event-live-streaming": {
+   "cover": {
+    "w": 1600,
+    "h": 900,
+    "alt": "空无一人的阶梯式讲堂，成排木椅带翻板桌面，左侧有拱形窗户",
+    "credit": {
+     "creator": "Yinan Chen",
+     "source": "wikimedia",
+     "source_name": "Wikimedia Commons",
+     "license": "Public Domain",
+     "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "landing": "https://commons.wikimedia.org/wiki/File:Gfp-lecture-hall.jpg",
+     "title": "Gfp-lecture-hall"
+    },
+    "src": "/images/hybrid-event-live-streaming/cover.webp",
+    "src800": "/images/hybrid-event-live-streaming/cover-800.webp",
+    "src720": "/images/hybrid-event-live-streaming/cover-720.webp",
+    "src400": "/images/hybrid-event-live-streaming/cover-400.webp",
+    "altEn": "Empty tiered lecture hall with wooden seats and fold-up writing tablets, arched window on the left"
+   },
+   "og": "/images/hybrid-event-live-streaming/og.jpg",
+   "inline": [
+    {
+     "src": "/images/hybrid-event-live-streaming/inline-1.webp",
+     "w": 1200,
+     "h": 900,
+     "alt": "从舞台望向空无一人的华丽剧场观众席与包厢，舞台上亮着一盏工作灯",
+     "caption": "现场大屏放大和线上节目输出不是同一种构图，要分别考虑两类观众",
+     "credit": {
+      "creator": "Avacado-pie",
+      "source": "wikimedia",
+      "source_name": "Wikimedia Commons",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "landing": "https://commons.wikimedia.org/wiki/File:Paramount_Theatre_Seating_View_(empty).jpg",
+      "title": "Paramount Theatre Seating View (empty)"
+     },
+     "altEn": "View from an empty ornate theater stage toward balcony seating, with a ghost light lit on the floor",
+     "captionEn": "House IMAG and the livestream program feed are different framing jobs; plan for both audiences"
+    },
+    {
+     "src": "/images/hybrid-event-live-streaming/inline-2.webp",
+     "w": 1024,
+     "h": 768,
+     "alt": "从舞台下方仰拍灯架，一排筒灯悬挂在金属桁架上，两侧有幕布",
+     "caption": "混合式活动的制作要同时照顾现场扩声、舞台画面和送给线上的节目流",
+     "credit": {
+      "creator": "Vikebe",
+      "source": "wikimedia",
+      "source_name": "Wikimedia Commons",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "landing": "https://commons.wikimedia.org/wiki/File:Stage_lighting_-_Theatre_Hall_De_Vooruit_as_seen_from_below.jpg",
+      "title": "Stage lighting - Theatre Hall De Vooruit as seen from below"
+     },
+     "altEn": "Looking up at a stage lighting truss with PAR cans and draped curtains on either side",
+     "captionEn": "Hybrid production must cover house sound, stage picture, and the program feed for remote viewers"
+    }
+   ]
   }
  },
  "site": {
