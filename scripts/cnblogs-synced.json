@@ -111,6 +111,13 @@
       "title": "企业直播容灾怎么做：备路推流、主备切换与断流恢复的实践建议",
       "url": "https://www.cnblogs.com/NickYao/p/23879397",
       "syncedAt": "2026-12-05T09:10:14+08:00"
+    },
+    {
+      "slug": "hybrid-event-live-streaming",
+      "postid": "23903088",
+      "title": "线上线下结合的混合式活动直播怎么做：两路声音、画面构图与远程互动",
+      "url": "https://www.cnblogs.com/NickYao/p/23903088",
+      "syncedAt": "2026-12-08T09:39:49+08:00"
     }
   ]
 }
