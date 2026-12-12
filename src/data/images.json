@@ -1703,6 +1703,66 @@
      "captionEn": "Hybrid production must cover house sound, stage picture, and the program feed for remote viewers"
     }
    ]
+  },
+  "live-vod-captions": {
+   "cover": {
+    "w": 1024,
+    "h": 576,
+    "alt": "笔记本电脑键盘上放着一副头戴式耳机，背景是虚化的屏幕与彩色光斑",
+    "credit": {
+     "creator": "rawpixel 公共领域图库",
+     "source": "rawpixel",
+     "source_name": "rawpixel 公共领域图库",
+     "license": "CC0",
+     "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "landing": "https://www.rawpixel.com/image/5903548/photo-image-background-public-domain-technology",
+     "title": "Free close headphone laptop image"
+    },
+    "src": "/images/live-vod-captions/cover.webp",
+    "src800": "/images/live-vod-captions/cover-800.webp",
+    "src720": "/images/live-vod-captions/cover-720.webp",
+    "src400": "/images/live-vod-captions/cover-400.webp",
+    "altEn": "Over-ear headphones resting on a laptop keyboard, with a blurred screen and colored lights in the background"
+   },
+   "og": "/images/live-vod-captions/og.jpg",
+   "inline": [
+    {
+     "src": "/images/live-vod-captions/inline-1.webp",
+     "w": 1200,
+     "h": 537,
+     "alt": "一台 1940 年代打字机的键盘特写，圆形键帽上印着字母、数字和退格、换档等功能键",
+     "caption": "字幕文本要记录实际说出的内容，人名、产品名和术语需要对照术语表校对",
+     "credit": {
+      "creator": "Cbaile19",
+      "source": "wikimedia",
+      "source_name": "Wikimedia Commons",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "landing": "https://commons.wikimedia.org/wiki/File:Woodstock_typewriter,_1940s,_daylight_-_keyboard.jpg",
+      "title": "Woodstock typewriter, 1940s, daylight - keyboard"
+     },
+     "altEn": "Close-up of a 1940s typewriter keyboard with round keys for letters, numbers, backspace, and shift",
+     "captionEn": "Caption text should record what was actually said; names, product terms, and jargon need checking against a glossary"
+    },
+    {
+     "src": "/images/live-vod-captions/inline-2.webp",
+     "w": 1024,
+     "h": 576,
+     "alt": "暖色灯光下盘绕的电影胶片，片孔和齿孔清晰可见",
+     "caption": "回放如果经过剪辑，字幕时间轴要按剪辑后的成片重新对齐",
+     "credit": {
+      "creator": "rawpixel 公共领域图库",
+      "source": "rawpixel",
+      "source_name": "rawpixel 公共领域图库",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "landing": "https://www.rawpixel.com/image/8812153/film-reel",
+      "title": "Film reel"
+     },
+     "altEn": "Coiled motion-picture film in warm light, with sprocket holes clearly visible",
+     "captionEn": "If the replay was edited, realign the caption timeline to the edited file"
+    }
+   ]
   }
  },
  "site": {
