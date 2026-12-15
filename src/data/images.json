@@ -1763,6 +1763,65 @@
      "captionEn": "If the replay was edited, realign the caption timeline to the edited file"
     }
    ]
+  },
+  "enterprise-video-portal": {
+   "cover": {
+    "w": 1024,
+    "h": 576,
+    "alt": "一面深色木质卡片目录柜，许多小抽屉上贴着分类标签，标签写着不同的主题和编号",
+    "credit": {
+     "creator": "rawpixel 公共领域图库",
+     "source": "rawpixel",
+     "source_name": "rawpixel 公共领域图库",
+     "license": "CC0",
+     "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "landing": "https://www.rawpixel.com/image/6067832/free-public-domain-cc0-photo"
+    },
+    "src": "/images/enterprise-video-portal/cover.webp",
+    "src800": "/images/enterprise-video-portal/cover-800.webp",
+    "src720": "/images/enterprise-video-portal/cover-720.webp",
+    "src400": "/images/enterprise-video-portal/cover-400.webp",
+    "altEn": "A dark wooden card catalog cabinet with rows of small drawers labeled by subject and number"
+   },
+   "og": "/images/enterprise-video-portal/og.jpg",
+   "inline": [
+    {
+     "src": "/images/enterprise-video-portal/inline-1.webp",
+     "w": 1200,
+     "h": 900,
+     "alt": "浅色木质卡片目录柜的一排排小抽屉，每个抽屉带金属拉手和标签框",
+     "caption": "分类要按观众查找内容的习惯来设计，层级不宜过深",
+     "credit": {
+      "creator": "MarkBuckawicki",
+      "title": "Wooden Card Catalog Furniture",
+      "source": "wikimedia",
+      "source_name": "Wikimedia Commons",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "landing": "https://commons.wikimedia.org/w/index.php?curid=68147692"
+     },
+     "altEn": "Rows of small drawers on a light wooden card catalog, each with a metal pull and a label holder",
+     "captionEn": "Design categories around how viewers look for content, and keep the levels shallow"
+    },
+    {
+     "src": "/images/enterprise-video-portal/inline-2.webp",
+     "w": 1200,
+     "h": 1807,
+     "alt": "档案室里一排排浅灰色的移动式档案柜，其中一个柜门打开，露出里面的档案盒",
+     "caption": "内部培训等内容应放在需要授权的门户里，并在人员或合作关系变化后及时收回权限",
+     "credit": {
+      "creator": "Jabbi",
+      "title": "Rvk mun arch file cabinets 2011",
+      "source": "wikimedia",
+      "source_name": "Wikimedia Commons",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "landing": "https://commons.wikimedia.org/w/index.php?curid=15664522"
+     },
+     "altEn": "Rows of light gray mobile archive cabinets in an archive room, one door open to show boxes inside",
+     "captionEn": "Keep internal training and similar content in a portal that requires authorization, and revoke access promptly when people or partnerships change"
+    }
+   ]
   }
  },
  "site": {
