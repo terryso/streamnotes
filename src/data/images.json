@@ -1822,6 +1822,66 @@
      "captionEn": "Keep internal training and similar content in a portal that requires authorization, and revoke access promptly when people or partnerships change"
     }
    ]
+  },
+  "live-simultaneous-interpretation": {
+   "cover": {
+    "w": 1600,
+    "h": 900,
+    "alt": "空无一人的礼堂后排，红色座椅上方的木格栅墙上开着几扇同传间的玻璃窗",
+    "credit": {
+     "creator": "Guylaen",
+     "source": "wikimedia",
+     "source_name": "Wikimedia Commons",
+     "license": "CC0",
+     "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "landing": "https://commons.wikimedia.org/wiki/File:Irvine_Auditorium_MIIS_2.jpg",
+     "title": "Irvine Auditorium MIIS 2"
+    },
+    "src": "/images/live-simultaneous-interpretation/cover.webp",
+    "src800": "/images/live-simultaneous-interpretation/cover-800.webp",
+    "src720": "/images/live-simultaneous-interpretation/cover-720.webp",
+    "src400": "/images/live-simultaneous-interpretation/cover-400.webp",
+    "altEn": "Back rows of an empty auditorium, with glass windows of interpretation booths set into the wood-slatted wall above the red seats"
+   },
+   "og": "/images/live-simultaneous-interpretation/og.jpg",
+   "inline": [
+    {
+     "src": "/images/live-simultaneous-interpretation/inline-1.webp",
+     "w": 1200,
+     "h": 675,
+     "alt": "同传间内部，桌上放着显示器、键盘和译员控制台，两把椅子对着朝向会场的玻璃窗",
+     "caption": "译员需要听到干净的讲者原声，并能通过玻璃窗或监视器看到讲者和课件",
+     "credit": {
+      "creator": "Guylaen",
+      "source": "wikimedia",
+      "source_name": "Wikimedia Commons",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "landing": "https://commons.wikimedia.org/wiki/File:Irvine_Auditorium_MIIS_9.jpg",
+      "title": "Irvine Auditorium MIIS 9"
+     },
+     "altEn": "Inside an interpretation booth: a desk with a monitor, keyboard, and interpreter console, and two chairs facing the glass window toward the hall",
+     "captionEn": "Interpreters need a clean feed of the speaker and a view of the speaker and slides, through the booth window or on a monitor"
+    },
+    {
+     "src": "/images/live-simultaneous-interpretation/inline-2.webp",
+     "w": 1200,
+     "h": 675,
+     "alt": "木格栅墙上两扇相邻同传间的玻璃窗，窗内可见灯光和隔板",
+     "caption": "每种语言的译文应分别收录，作为独立音轨送出，让观众自己选择语言",
+     "credit": {
+      "creator": "Guylaen",
+      "source": "wikimedia",
+      "source_name": "Wikimedia Commons",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "landing": "https://commons.wikimedia.org/wiki/File:Irvine_Auditorium_MIIS_5.jpg",
+      "title": "Irvine Auditorium MIIS 5"
+     },
+     "altEn": "Two neighbouring interpretation booth windows in a wood-slatted wall, with lights and partitions visible inside",
+     "captionEn": "Each interpreted language should be captured separately and delivered as its own audio track so viewers can choose a language"
+    }
+   ]
   }
  },
  "site": {
