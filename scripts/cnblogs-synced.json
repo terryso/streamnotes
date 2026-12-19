@@ -132,6 +132,13 @@
       "title": "企业直播多语言同传怎么做：译员信号、语言音轨与观众切换",
       "url": "https://www.cnblogs.com/NickYao/p/23997747",
       "syncedAt": "2026-12-17T09:11:40+08:00"
+    },
+    {
+      "slug": "enterprise-lan-live-ecdn",
+      "postid": "24020039",
+      "title": "企业内网直播怎么防出口拥堵：带宽评估、本地缓存与 eCDN 方案对比",
+      "url": "https://www.cnblogs.com/NickYao/p/24020039",
+      "syncedAt": "2026-12-19T09:16:33+08:00"
     }
   ]
 }
