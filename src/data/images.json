@@ -1882,6 +1882,66 @@
      "captionEn": "Each interpreted language should be captured separately and delivered as its own audio track so viewers can choose a language"
     }
    ]
+  },
+  "enterprise-lan-live-ecdn": {
+   "cover": {
+    "w": 1600,
+    "h": 900,
+    "alt": "企业机房内插满蓝色、绿色和黄色网线的以太网交换机端口特写，指示灯亮起",
+    "credit": {
+     "creator": "Raysonho @ Open Grid Scheduler / Grid Engine",
+     "source": "wikimedia",
+     "source_name": "Wikimedia Commons",
+     "license": "CC0",
+     "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "landing": "https://commons.wikimedia.org/wiki/File:EthernetSwitch.jpg",
+     "title": "EthernetSwitch"
+    },
+    "src": "/images/enterprise-lan-live-ecdn/cover.webp",
+    "src800": "/images/enterprise-lan-live-ecdn/cover-800.webp",
+    "src720": "/images/enterprise-lan-live-ecdn/cover-720.webp",
+    "src400": "/images/enterprise-lan-live-ecdn/cover-400.webp",
+    "altEn": "Close-up of an enterprise Ethernet switch populated with blue, green, yellow, and gray network patch cables and lit status LEDs"
+   },
+   "og": "/images/enterprise-lan-live-ecdn/og.jpg",
+   "inline": [
+    {
+     "src": "/images/enterprise-lan-live-ecdn/inline-1.webp",
+     "w": 1200,
+     "h": 800,
+     "alt": "采光充足的现代企业会议室，白色长桌两侧整齐摆放着黑色座椅，窗外可见办公楼",
+     "caption": "大型全员大会时，会议室和分会场大屏优先走有线网络集中观看，可显著降低同出口并发压力",
+     "credit": {
+      "creator": "Breather",
+      "source": "wikimedia",
+      "source_name": "Wikimedia Commons",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "landing": "https://commons.wikimedia.org/wiki/File:Minimalist_meeting_room_(Unsplash).jpg",
+      "title": "Minimalist meeting room (Unsplash)"
+     },
+     "altEn": "Bright modern corporate conference room with a long white table, black chairs along both sides, and large windows overlooking neighboring office buildings",
+     "captionEn": "Connecting conference-room displays over wired Ethernet for group viewing significantly reduces concurrent office egress demand during all-hands broadcasts"
+    },
+    {
+     "src": "/images/enterprise-lan-live-ecdn/inline-2.webp",
+     "w": 1200,
+     "h": 800,
+     "alt": "简洁的办公讨论室，木质长桌配灰色座椅，正面墙上挂着用于方案规划的玻璃白板",
+     "caption": "开播前由 IT 与直播团队在真实办公网段完成策略核对、分阶段压测和回退演练",
+     "credit": {
+      "creator": "Pexels",
+      "source": "wikimedia",
+      "source_name": "Wikimedia Commons",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "landing": "https://commons.wikimedia.org/wiki/File:Chairs-2181923.jpg",
+      "title": "Chairs-2181923"
+     },
+     "altEn": "Minimalist office planning room with a wooden conference table, gray chairs, and a glass whiteboard mounted on the front wall",
+     "captionEn": "IT and broadcast teams should verify firewall policies, run staged tests on real office subnets, and drill fallback paths before broadcast day"
+    }
+   ]
   }
  },
  "site": {
