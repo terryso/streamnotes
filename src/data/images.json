@@ -1942,6 +1942,66 @@
      "captionEn": "IT and broadcast teams should verify firewall policies, run staged tests on real office subnets, and drill fallback paths before broadcast day"
     }
    ]
+  },
+  "video-codec-selection": {
+   "cover": {
+    "w": 1600,
+    "h": 900,
+    "alt": "配备大型监看屏幕、调音台与机架设备的现代音视频制作控制室",
+    "credit": {
+     "creator": "Nilo Velez",
+     "source": "wordpress",
+     "source_name": "WordPress Photo Directory",
+     "license": "CC0",
+     "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "landing": "https://wordpress.org/photos/photo/1526833610/",
+     "title": "A modern music production studio featuring two keyboards, a mixer console, rack hardware, and a wall-mounted monitor"
+    },
+    "src": "/images/video-codec-selection/cover.webp",
+    "src800": "/images/video-codec-selection/cover-800.webp",
+    "src720": "/images/video-codec-selection/cover-720.webp",
+    "src400": "/images/video-codec-selection/cover-400.webp",
+    "altEn": "Modern media production control room with a wall-mounted editing monitor, mixing console, and equipment rack"
+   },
+   "og": "/images/video-codec-selection/og.jpg",
+   "inline": [
+    {
+     "src": "/images/video-codec-selection/inline-1.webp",
+     "w": 1200,
+     "h": 800,
+     "alt": "音视频制作台与机架处理设备近景",
+     "caption": "上行采集与实时转码环节决定了编码算力上限，直播场景优先保证链路稳定与低延迟",
+     "credit": {
+      "creator": "Nilo Velez",
+      "source": "wordpress",
+      "source_name": "WordPress Photo Directory",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "landing": "https://wordpress.org/photos/photo/6826833595/",
+      "title": "A close-up view of an audio mixing console and rack hardware in a studio"
+     },
+     "altEn": "Close-up of a studio mixing console and rack-mounted media processing hardware",
+     "captionEn": "Ingest and real-time transcoding define the compute budget, making stability and low latency the top priority for live workflows"
+    },
+    {
+     "src": "/images/video-codec-selection/inline-2.webp",
+     "w": 1200,
+     "h": 800,
+     "alt": "配备吊装投影仪、投影幕布与整齐座椅的企业培训会议室",
+     "caption": "企业观看终端横跨办公电脑、移动设备与会议室大屏，上线新编码前需在真实终端验证硬解与回退",
+     "credit": {
+      "creator": "Nilo Velez",
+      "source": "wordpress",
+      "source_name": "WordPress Photo Directory",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "landing": "https://wordpress.org/photos/photo/9766638734/",
+      "title": "A compact conference room showcasing white chairs, a projector screen, and a whiteboard"
+     },
+     "altEn": "Enterprise training room with an overhead projector, projection screen, and rows of white chairs",
+     "captionEn": "Corporate audiences watch across laptops, phones, and meeting-room screens, so hardware decode and H.264 fallback should be verified on real devices"
+    }
+   ]
   }
  },
  "site": {
