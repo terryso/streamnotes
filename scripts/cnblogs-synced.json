@@ -139,6 +139,13 @@
       "title": "企业内网直播怎么防出口拥堵：带宽评估、本地缓存与 eCDN 方案对比",
       "url": "https://www.cnblogs.com/NickYao/p/24020039",
       "syncedAt": "2026-12-19T09:16:33+08:00"
+    },
+    {
+      "slug": "video-codec-selection",
+      "postid": "24042102",
+      "title": "企业直播与点播视频编码选型：H.264、H.265（HEVC）与 AV1 怎么取舍",
+      "url": "https://www.cnblogs.com/NickYao/p/24042102",
+      "syncedAt": "2026-12-22T09:09:51+08:00"
     }
   ]
 }
