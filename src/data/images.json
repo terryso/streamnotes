@@ -2002,6 +2002,66 @@
      "captionEn": "Corporate audiences watch across laptops, phones, and meeting-room screens, so hardware decode and H.264 fallback should be verified on real devices"
     }
    ]
+  },
+  "financial-dual-recording": {
+   "cover": {
+    "w": 1600,
+    "h": 900,
+    "alt": "档案架上整齐存放的历史账册与记录卷宗",
+    "credit": {
+     "creator": "Jennifer Bourn",
+     "source": "wordpress",
+     "source_name": "WordPress Photo Directory",
+     "license": "CC0",
+     "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "landing": "https://wordpress.org/photos/photo/44561eb320/",
+     "title": "Historic government book and records archive"
+    },
+    "src": "/images/financial-dual-recording/cover.webp",
+    "src800": "/images/financial-dual-recording/cover-800.webp",
+    "src720": "/images/financial-dual-recording/cover-720.webp",
+    "src400": "/images/financial-dual-recording/cover-400.webp",
+    "altEn": "Archive shelves holding rows of historic ledgers and bound records"
+   },
+   "og": "/images/financial-dual-recording/og.jpg",
+   "inline": [
+    {
+     "src": "/images/financial-dual-recording/inline-1.webp",
+     "w": 1200,
+     "h": 800,
+     "alt": "蓝天下安装在立杆上的监控摄像机",
+     "caption": "现场双录要同时保证画面构图和交谈可辨，设备装好后仍需在真实业务环境中试录",
+     "credit": {
+      "creator": "Nilo Velez",
+      "source": "wordpress",
+      "source_name": "WordPress Photo Directory",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "landing": "https://wordpress.org/photos/photo/5626637e0c/",
+      "title": "Security camera on top a blue building with a deep blue sky behind"
+     },
+     "altEn": "Security camera mounted on a pole against a clear blue sky",
+     "captionEn": "On-site dual recording has to keep both framing and speech intelligible, so devices should be test-recorded in the real business setting"
+    },
+    {
+     "src": "/images/financial-dual-recording/inline-2.webp",
+     "w": 1200,
+     "h": 800,
+     "alt": "银行金库门内侧的锁栓与机械结构",
+     "caption": "双录资料包含面部、声音和证件信息，保存与调阅需要限定保管主体、期限和访问权限",
+     "credit": {
+      "creator": "Topher",
+      "source": "wordpress",
+      "source_name": "WordPress Photo Directory",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "landing": "https://wordpress.org/photos/photo/76567f7bf4/",
+      "title": "View of the inside of a bank vault door, showing its complicated workings"
+     },
+     "altEn": "Inside of a bank vault door showing bolts and mechanical locking hardware",
+     "captionEn": "Dual-recording files contain faces, voices, and identity documents, so custody, retention, and access should be limited"
+    }
+   ]
   }
  },
  "site": {
