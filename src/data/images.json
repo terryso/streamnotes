@@ -2062,6 +2062,66 @@
      "captionEn": "Dual-recording files contain faces, voices, and identity documents, so custody, retention, and access should be limited"
     }
    ]
+  },
+  "enterprise-annual-meeting-live": {
+   "cover": {
+    "w": 1600,
+    "h": 900,
+    "alt": "企业大型年会与全员大会主会场礼堂与舞台全景",
+    "credit": {
+     "creator": "Duane Lempke",
+     "source": "wikimedia",
+     "source_name": "Wikimedia Commons",
+     "license": "CC0",
+     "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "landing": "https://commons.wikimedia.org/wiki/File:AndrewMellonAuditoriumStageAuditorium.jpg",
+     "title": "Andrew Mellon Auditorium stage view"
+    },
+    "src": "/images/enterprise-annual-meeting-live/cover.webp",
+    "src800": "/images/enterprise-annual-meeting-live/cover-800.webp",
+    "src720": "/images/enterprise-annual-meeting-live/cover-720.webp",
+    "src400": "/images/enterprise-annual-meeting-live/cover-400.webp",
+    "altEn": "Wide view of a grand auditorium and stage prepared for an enterprise annual meeting or all-hands event"
+   },
+   "og": "/images/enterprise-annual-meeting-live/og.jpg",
+   "inline": [
+    {
+     "src": "/images/enterprise-annual-meeting-live/inline-1.webp",
+     "w": 1200,
+     "h": 804,
+     "alt": "主会场礼堂后方观众看台与音视频导播机位区视角",
+     "caption": "大型主会场需提前规划摄像机位、导播控制区与独立有线推流网络，避免现场共享网络波动影响播出",
+     "credit": {
+      "creator": "Duane Lempke",
+      "source": "wikimedia",
+      "source_name": "Wikimedia Commons",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "landing": "https://commons.wikimedia.org/wiki/File:AndrewMellonAuditoriumEntranceAuditorium.jpg",
+      "title": "Andrew Mellon Auditorium audience and balcony view"
+     },
+     "altEn": "Rear view of a main auditorium showing the seating balcony and elevated broadcast booth positions",
+     "captionEn": "Plan camera positions, control booths, and dedicated wired ingest lines early so shared venue networks never disrupt the broadcast"
+    },
+    {
+     "src": "/images/enterprise-annual-meeting-live/inline-2.webp",
+     "w": 1200,
+     "h": 900,
+     "alt": "配备长会议桌与现代照明的异地分公司会议室",
+     "caption": "跨区域分会场建议采用专用有线播放机在会议室集中拉流观看，减少办公网出口并发压力",
+     "credit": {
+      "creator": "Rashed Hossain",
+      "source": "wordpress",
+      "source_name": "WordPress Photo Directory",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "landing": "https://wordpress.org/photos/photo/2206a200df/",
+      "title": "Modern conference room with a long wooden table"
+     },
+     "altEn": "Modern regional branch conference room with a long wooden table and bright lighting",
+     "captionEn": "Have regional branches pull a single wired stream into conference rooms to reduce duplicate traffic on corporate internet uplinks"
+    }
+   ]
   }
  },
  "site": {
