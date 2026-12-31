@@ -2122,6 +2122,66 @@
      "captionEn": "Have regional branches pull a single wired stream into conference rooms to reduce duplicate traffic on corporate internet uplinks"
     }
    ]
+  },
+  "live-ingest-protocols": {
+   "cover": {
+    "w": 1600,
+    "h": 900,
+    "alt": "暗光环境下的数字音视频调音台与推子状态屏特写",
+    "credit": {
+     "creator": "Nilo Velez",
+     "source": "wordpress",
+     "source_name": "WordPress Photo Directory",
+     "license": "CC0",
+     "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "landing": "https://wordpress.org/photos/photo/79467d7229/",
+     "title": "A close-up of a professional audio mixing console with various sliders, buttons, and a digital display"
+    },
+    "src": "/images/live-ingest-protocols/cover.webp",
+    "src800": "/images/live-ingest-protocols/cover-800.webp",
+    "src720": "/images/live-ingest-protocols/cover-720.webp",
+    "src400": "/images/live-ingest-protocols/cover-400.webp",
+    "altEn": "Close-up of a dark digital broadcast mixing console with illuminated buttons, faders, and status screen"
+   },
+   "og": "/images/live-ingest-protocols/og.jpg",
+   "inline": [
+    {
+     "src": "/images/live-ingest-protocols/inline-1.webp",
+     "w": 1024,
+     "h": 683,
+     "alt": "盘绕在纯色桌面上的白色以太网线与水晶头特写",
+     "caption": "推流上行依赖现场物理网络与传输层协议，丢包与往返时延（RTT）直接决定 TCP 与 UDP 协议的表现差异",
+     "credit": {
+      "creator": "Markus Spiske",
+      "source": "rawpixel",
+      "source_name": "rawpixel 公共领域图库",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "landing": "https://www.rawpixel.com/image/432022/lan-cable",
+      "title": "Close network connection ethernet cable"
+     },
+     "altEn": "Coiled white Ethernet cable and RJ45 connector on a clean teal surface",
+     "captionEn": "Live ingest depends on the venue network and transport layer, where packet loss and RTT separate TCP and UDP protocols"
+    },
+    {
+     "src": "/images/live-ingest-protocols/inline-2.webp",
+     "w": 1024,
+     "h": 683,
+     "alt": "昏暗控制室里的导播控制台旋钮与后方笔记本电脑监控界面",
+     "caption": "切换推流协议前，需同步核对编码器参数、防火墙端口策略以及主备双路推流容灾方案",
+     "credit": {
+      "creator": "rawpixel 公共领域图库",
+      "source": "rawpixel",
+      "source_name": "rawpixel 公共领域图库",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "landing": "https://www.rawpixel.com/image/5914231/photo-image-background-public-domain-technology",
+      "title": "Free digital mixer image"
+     },
+     "altEn": "Broadcast control console knobs and faders in a dim room with a monitoring laptop behind it",
+     "captionEn": "Before switching ingest protocols, verify encoder settings, firewall port rules, and primary-backup failover together"
+    }
+   ]
   }
  },
  "site": {
