@@ -2182,6 +2182,66 @@
      "captionEn": "Before switching ingest protocols, verify encoder settings, firewall port rules, and primary-backup failover together"
     }
    ]
+  },
+  "enterprise-video-storage-archiving": {
+   "cover": {
+    "w": 1024,
+    "h": 576,
+    "alt": "机械硬盘内部的金属盘片与读写磁头特写",
+    "credit": {
+     "creator": "rawpixel 公共领域图库",
+     "source": "rawpixel",
+     "source_name": "rawpixel 公共领域图库",
+     "license": "CC0",
+     "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "landing": "https://www.rawpixel.com/image/6023150/hard-drive-free-public-domain-cc0-photo",
+     "title": "Hard drive"
+    },
+    "src": "/images/enterprise-video-storage-archiving/cover.webp",
+    "src800": "/images/enterprise-video-storage-archiving/cover-800.webp",
+    "src720": "/images/enterprise-video-storage-archiving/cover-720.webp",
+    "src400": "/images/enterprise-video-storage-archiving/cover-400.webp",
+    "altEn": "Close-up of the metal platter and read-write head inside a hard disk drive"
+   },
+   "og": "/images/enterprise-video-storage-archiving/og.jpg",
+   "inline": [
+    {
+     "src": "/images/enterprise-video-storage-archiving/inline-1.webp",
+     "w": 1024,
+     "h": 683,
+     "alt": "紫色光线下的硬盘盘片与上方读写磁头",
+     "caption": "母版、播放切片、字幕等文件应关联到同一内容编号，再分别制定存储策略",
+     "credit": {
+      "creator": "rawpixel 公共领域图库",
+      "source": "rawpixel",
+      "source_name": "rawpixel 公共领域图库",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "landing": "https://www.rawpixel.com/image/6036922/hard-drive-reader-free-public-domain-cc0-photo",
+      "title": "Hard drive reader"
+     },
+     "altEn": "Hard disk platter and read-write head under purple lighting",
+     "captionEn": "Associate master files, playback segments, and subtitles with the same content ID, then define a storage policy for each"
+    },
+    {
+     "src": "/images/enterprise-video-storage-archiving/inline-2.webp",
+     "w": 1024,
+     "h": 678,
+     "alt": "深色纹理背景上的硬盘读写磁头组件特写",
+     "caption": "归档后仍需定期检查文件完整性，并通过恢复演练确认视频能够正常读取",
+     "credit": {
+      "creator": "rawpixel 公共领域图库",
+      "source": "rawpixel",
+      "source_name": "rawpixel 公共领域图库",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "landing": "https://www.rawpixel.com/image/5915368/image-public-domain-free-arm",
+      "title": "Free hard drive actuator arm"
+     },
+     "altEn": "Close-up of a hard disk read-write head assembly against a dark textured background",
+     "captionEn": "After archiving, periodically verify file integrity and run restore tests to confirm that videos remain readable"
+    }
+   ]
   }
  },
  "site": {
